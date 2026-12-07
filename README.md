@@ -4,7 +4,6 @@
 
 Run simulated multi-agent workflows against adversarial inputs and get a structured **readiness score** before you deploy.
 
-**Live demo:** [agent-stress-simulator.vercel.app](https://agent-stress-simulator.vercel.app)
 
 ---
 
