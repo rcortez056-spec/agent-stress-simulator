@@ -1,5 +1,7 @@
 # Agent Stress Simulator
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-agent--stress--simulator.vercel.app-00e5ff?style=for-the-badge&logo=vercel&logoColor=black)](https://agent-stress-simulator.vercel.app) [![Built by Ramon Cortez](https://img.shields.io/badge/Built%20by-Ramon%20Cortez-00ff9d?style=for-the-badge)](https://linkedin.com/in/ramon-cortez-a227a2112)
+
 Run simulated multi-agent workflows against adversarial inputs and get a structured **readiness score** before you deploy.
 
 **Live demo:** [agent-stress-simulator.vercel.app](https://agent-stress-simulator.vercel.app)
